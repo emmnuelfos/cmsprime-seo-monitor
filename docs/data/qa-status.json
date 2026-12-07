@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30 22:15 UTC",
+  "run_at": "2026-12-07 22:40 UTC",
   "summary": {
     "PASS": 20,
     "FAIL": 1,
@@ -112,56 +112,56 @@
     {
       "check": "uptime_https://cmsprime.com/",
       "status": "PASS",
-      "detail": "HTTP 200 in 1.17s",
+      "detail": "HTTP 200 in 0.94s",
       "expected": null,
       "found": null
     },
     {
       "check": "uptime_https://cmsprime.com/ar/",
       "status": "PASS",
-      "detail": "HTTP 200 in 0.82s",
+      "detail": "HTTP 200 in 1.11s",
       "expected": null,
       "found": null
     },
     {
       "check": "uptime_https://cmsprime.com/fa/",
       "status": "PASS",
-      "detail": "HTTP 200 in 1.28s",
+      "detail": "HTTP 200 in 1.31s",
       "expected": null,
       "found": null
     },
     {
       "check": "uptime_https://cmsprime.com/metatrader-4/",
       "status": "PASS",
-      "detail": "HTTP 200 in 0.98s",
+      "detail": "HTTP 200 in 0.76s",
       "expected": null,
       "found": null
     },
     {
       "check": "uptime_https://cmsprime.com/online-forex-trading/",
       "status": "PASS",
-      "detail": "HTTP 200 in 1.04s",
+      "detail": "HTTP 200 in 0.84s",
       "expected": null,
       "found": null
     },
     {
       "check": "uptime_https://cmsprime.com/prop-trading/",
       "status": "PASS",
-      "detail": "HTTP 200 in 0.89s",
+      "detail": "HTTP 200 in 0.71s",
       "expected": null,
       "found": null
     },
     {
       "check": "uptime_https://cmsprime.com/account-comparison/",
       "status": "PASS",
-      "detail": "HTTP 200 in 0.86s",
+      "detail": "HTTP 200 in 0.65s",
       "expected": null,
       "found": null
     },
     {
       "check": "uptime_https://cmsprime.com/licenses-regulations/",
       "status": "PASS",
-      "detail": "HTTP 200 in 0.89s",
+      "detail": "HTTP 200 in 0.66s",
       "expected": null,
       "found": null
     },
