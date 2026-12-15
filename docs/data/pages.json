@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-15",
   "rows": [
     {
       "URL": "https://cmsprime.com/",
       "HTTP": "200",
-      "Fetch (s)": 0.25,
+      "Fetch (s)": 0.11,
       "Size (KB)": 605,
       "Title length": 59,
       "Desc length": 140,
@@ -17,12 +17,12 @@
       "RB JS in head": 2,
       "Total images": 344,
       "Images no dims": 304,
-      "Images no lazy": 129
+      "Images no lazy": 149
     },
     {
       "URL": "https://cmsprime.com/metatrader-4/",
       "HTTP": "200",
-      "Fetch (s)": 0.27,
+      "Fetch (s)": 0.25,
       "Size (KB)": 401,
       "Title length": 53,
       "Desc length": 119,
@@ -35,12 +35,12 @@
       "RB JS in head": 3,
       "Total images": 34,
       "Images no dims": 10,
-      "Images no lazy": 3
+      "Images no lazy": 15
     },
     {
       "URL": "https://cmsprime.com/online-forex-trading/",
       "HTTP": "200",
-      "Fetch (s)": 0.19,
+      "Fetch (s)": 0.26,
       "Size (KB)": 444,
       "Title length": 60,
       "Desc length": 137,
@@ -53,13 +53,13 @@
       "RB JS in head": 3,
       "Total images": 312,
       "Images no dims": 282,
-      "Images no lazy": 123
+      "Images no lazy": 138
     },
     {
       "URL": "https://cmsprime.com/stock-cfds-trading/",
       "HTTP": "200",
-      "Fetch (s)": 0.23,
-      "Size (KB)": 407,
+      "Fetch (s)": 0.24,
+      "Size (KB)": 406,
       "Title length": 54,
       "Desc length": 126,
       "Canonical OK": "Y",
@@ -71,12 +71,12 @@
       "RB JS in head": 3,
       "Total images": 300,
       "Images no dims": 270,
-      "Images no lazy": 123
+      "Images no lazy": 138
     },
     {
       "URL": "https://cmsprime.com/ar/metatrader-4/",
       "HTTP": "200",
-      "Fetch (s)": 1.14,
+      "Fetch (s)": 1.12,
       "Size (KB)": 375,
       "Title length": 50,
       "Desc length": 122,
@@ -89,12 +89,12 @@
       "RB JS in head": 3,
       "Total images": 17,
       "Images no dims": 5,
-      "Images no lazy": 11
+      "Images no lazy": 15
     },
     {
       "URL": "https://cmsprime.com/fa/metatrader-4/",
       "HTTP": "200",
-      "Fetch (s)": 1.21,
+      "Fetch (s)": 1.35,
       "Size (KB)": 374,
       "Title length": 51,
       "Desc length": 139,
@@ -107,7 +107,7 @@
       "RB JS in head": 3,
       "Total images": 17,
       "Images no dims": 5,
-      "Images no lazy": 11
+      "Images no lazy": 15
     }
   ]
 }
